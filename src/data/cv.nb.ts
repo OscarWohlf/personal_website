@@ -3,7 +3,7 @@ import type { CVData } from "./cv"
 
 const data: CVData = {
   CV_URL: "/papers/Oscar_Wohlfahrt_CV.pdf",
-  lastUpdated: "august 2026",
+  lastUpdated: "desember 2026",
   education: [
     {
       title: "MSc Computational Science & Engineering",
@@ -51,6 +51,16 @@ const data: CVData = {
     },
   ],
   experience: [
+    {
+      role: "Forskningsassistent — Apertus 2.0 post-training (deltid)",
+      org: "EPFL AI Center — Swiss AI Initiative",
+      where: "Lausanne, Sveits",
+      period: "Sep 2026 - nå",
+      details: [
+        "Utvikler SFT-data og evalueringer for kunnskap og faktakorrekthet i Apertus 2.0, Sveits' åpne språkmodell.",
+        "Bygger et NeMo RL-miljø på CSCS Alps-superdatamaskinen for å trene kalibrert atferd: å svare når modellen vet, avstå når den ikke vet, og korrigere feilaktige premisser.",
+      ],
+    },
     {
       role: "Software Engineering Intern",
       org: "Accenture / Telenor AI Factory",

@@ -32,6 +32,15 @@ export default function Contact() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-[120px,1fr] gap-2 p-4">
+          <dt className={label}>Google Scholar</dt>
+          <dd className={value}>
+            <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=Gqd_G-kAAAAJ" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-stone-950 dark:hover:text-white">
+              Google Scholar profile
+            </a>
+          </dd>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-[120px,1fr] gap-2 p-4">
           <dt className={label}>LinkedIn</dt>
           <dd className={value}>
             <a href="https://linkedin.com/in/oscar-wohlfahrt-11bb51224" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-stone-950 dark:hover:text-white">
